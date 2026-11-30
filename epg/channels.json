@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:33:11Z",
+  "generatedAt": "2026-11-30T03:10:46Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -3055,6 +3055,22 @@
       "streams": [
         {
           "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "YanbianCineseComprehensiveChannel.cn",
+      "name": "汉语综合频道",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
           "quality": null,
           "userAgent": null,
           "referrer": null
