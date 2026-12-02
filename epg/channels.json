@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:09:27Z",
+  "generatedAt": "2026-12-02T07:36:33Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -710,12 +710,6 @@
           "referrer": null
         },
         {
-          "url": "https://dai.google.com/linear/hls/event/r4sa-f6GSN2XIvzKv5jVng/master.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
           "url": "https://dash4.antik.sk/live/test_cgtn/playlist.m3u8",
           "quality": null,
           "userAgent": null,
@@ -738,18 +732,6 @@
           "quality": "1080p",
           "userAgent": null,
           "referrer": null
-        },
-        {
-          "url": "https://news.cgtn.com/resource/live/english/cgtn-news.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225917/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
         }
       ]
     },
@@ -770,12 +752,6 @@
         {
           "url": "https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8",
           "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8",
-          "quality": "576p",
           "userAgent": null,
           "referrer": null
         }
@@ -818,12 +794,6 @@
           "quality": "1080p",
           "userAgent": null,
           "referrer": null
-        },
-        {
-          "url": "https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
         }
       ]
     },
@@ -858,12 +828,6 @@
           "quality": null,
           "userAgent": null,
           "referrer": null
-        },
-        {
-          "url": "https://news.cgtn.com/resource/live/french/cgtn-f.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
         }
       ]
     },
@@ -894,12 +858,6 @@
         {
           "url": "https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8",
           "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8",
-          "quality": "576p",
           "userAgent": null,
           "referrer": null
         },
@@ -940,12 +898,6 @@
         {
           "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8",
           "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "https://news.cgtn.com/resource/live/espanol/cgtn-e.m3u8",
-          "quality": "576p",
           "userAgent": null,
           "referrer": null
         },
@@ -1012,6 +964,54 @@
       ]
     },
     {
+      "id": "ChinaenVivo.cn",
+      "name": "China en Vivo",
+      "country": "CN",
+      "logo": "https://i.imgur.com/xN3thUv.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChineMerveille.cn",
+      "name": "Chine Merveille",
+      "country": "CN",
+      "logo": "https://i.imgur.com/FlbLRC4.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CloseUpChina.cn",
+      "name": "Close-Up China",
+      "country": "CN",
+      "logo": "https://i.imgur.com/Erol9gj.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "DaAi2.tw",
       "name": "DaAi 2",
       "country": "TW",
@@ -1022,12 +1022,6 @@
         {
           "url": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8",
           "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8",
-          "quality": "1080p",
           "userAgent": null,
           "referrer": null
         }
@@ -1455,22 +1449,6 @@
         },
         {
           "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225696/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "MOMOTV.tw",
-      "name": "MOMO購物台",
-      "country": "TW",
-      "logo": "https://m.momoshop.com.tw/img/message.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8",
           "quality": "1080p",
           "userAgent": null,
           "referrer": null
