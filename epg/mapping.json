@@ -219,6 +219,11 @@
     "site": "tv.cctv.com",
     "siteID": "wsjk"
   },
+  "XiamenStarTVChina.cn": {
+    "upstreamID": "XiamenStarTVChina.cn@SD",
+    "site": "tv.cctv.com",
+    "siteID": "xiamen"
+  },
   "XizangTVChinese.cn": {
     "upstreamID": "XizangTVChinese.cn@SD",
     "site": "tv.cctv.com",
@@ -313,11 +318,6 @@
     "upstreamID": "ShenzhenSatelliteTV.cn@SD",
     "site": "nowplayer.now.com",
     "siteID": "540"
-  },
-  "TaiwanPlusTV.tw": {
-    "upstreamID": "TaiwanPlusTV.tw@SD",
-    "site": "taiwanplus.com",
-    "siteID": "#"
   },
   "CelestialMovies.hk": {
     "upstreamID": "CelestialMovies.hk@SD",
