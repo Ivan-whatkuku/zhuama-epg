@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:38:33Z",
+  "generatedAt": "2026-12-08T21:47:27Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -2380,6 +2380,22 @@
       ]
     },
     {
+      "id": "CETV3.cn",
+      "name": "中国教育电视台",
+      "country": "CN",
+      "logo": "https://i.imgur.com/nkXzRJ6.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "ChinaWeatherChannel.cn",
       "name": "中国气象频道",
       "country": "CN",
@@ -3464,6 +3480,22 @@
         {
           "url": "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "HunanEntertainmentChannel.cn",
+      "name": "湖南娱乐频道",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://192.151.150.154/live/hnyl.m3u8",
+          "quality": null,
           "userAgent": null,
           "referrer": null
         }

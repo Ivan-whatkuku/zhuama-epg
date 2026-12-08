@@ -114,6 +114,11 @@
     "site": "tv.cctv.com",
     "siteID": "cetv2"
   },
+  "CETV3.cn": {
+    "upstreamID": "CETV3.cn@SD",
+    "site": "tv.cctv.com",
+    "siteID": "cetv3"
+  },
   "CCTVTheFirstTheater.cn": {
     "upstreamID": "CCTVTheFirstTheater.cn@SD",
     "site": "tv.cctv.com",
