@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:18:46Z",
+  "generatedAt": "2026-12-18T01:15:21Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -712,6 +712,12 @@
         {
           "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
+          "quality": "720p",
           "userAgent": null,
           "referrer": null
         },
