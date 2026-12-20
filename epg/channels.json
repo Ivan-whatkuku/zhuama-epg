@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:31:10Z",
+  "generatedAt": "2026-12-20T15:34:50Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -1231,6 +1231,12 @@
       "category": "地方频道",
       "isSports": false,
       "streams": [
+        {
+          "url": "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
+          "quality": "2160p",
+          "userAgent": null,
+          "referrer": null
+        },
         {
           "url": "http://125.210.152.18:9090/live/GZWSHD_H265.m3u8",
           "quality": "360p",
