@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:25:27Z",
+  "generatedAt": "2026-12-23T01:58:36Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -343,12 +343,6 @@
       "category": "央视",
       "isSports": false,
       "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
         {
           "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
           "quality": null,
@@ -892,12 +886,6 @@
         {
           "url": "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8",
           "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
-          "quality": "576p",
           "userAgent": null,
           "referrer": null
         },
