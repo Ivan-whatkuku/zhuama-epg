@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T02:17:10Z",
+  "generatedAt": "2026-12-24T17:04:41Z",
   "validFrom": "2026-12-23T16:00:00Z",
-  "validUntil": "2026-12-26T03:25:00Z",
+  "validUntil": "2026-12-26T18:30:00Z",
   "channelCount": 64,
-  "programmeCount": 3806,
+  "programmeCount": 3860,
   "freshChannelCount": 64,
   "upstreamRevision": "ae9cc64f9497c602ec2f6e17857ae38b3aa1ff05",
   "mappedChannelCount": 66,
