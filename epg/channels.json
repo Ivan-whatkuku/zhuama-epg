@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:02:42Z",
+  "generatedAt": "2026-12-27T01:13:30Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -1836,7 +1836,7 @@
       "isSports": false,
       "streams": [
         {
-          "url": "https://live.wcetv.com/hls/master-ttvnews.m3u8",
+          "url": "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8",
           "quality": null,
           "userAgent": null,
           "referrer": null
