@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:49:17Z",
+  "generatedAt": "2026-12-28T01:58:09Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -18,8 +18,56 @@
       ]
     },
     {
+      "id": "AnhuiTV.cn",
+      "name": "Anhui TV",
+      "country": "CN",
+      "logo": "https://i.imgur.com/gDn101f.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "AnshunComprehensiveNewsChannel.cn",
+      "name": "Anshun Comprehensive News Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/anshun.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "AsianDrama.hk",
+      "name": "Asian Drama",
+      "country": "HK",
+      "logo": "https://i.imgur.com/wqtN7mH.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "BRTVKakuChildrensChannel.cn",
-      "name": "BRTV 卡酷少儿",
+      "name": "BRTV Kaku Childrens Channel",
       "country": "CN",
       "logo": "https://i.imgur.com/t8X4wPZ.png",
       "category": "地方频道",
@@ -50,6 +98,22 @@
       ]
     },
     {
+      "id": "BaichengTV.cn",
+      "name": "Baicheng TV",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/baicheng.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "BeautifulLifeTV.tw",
       "name": "Beautiful Life TV",
       "country": "TW",
@@ -59,6 +123,60 @@
       "streams": [
         {
           "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "BeijingSatelliteTV.cn",
+      "name": "Beijing Satellite TV",
+      "country": "CN",
+      "logo": "https://i.imgur.com/vsktAez.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://ivi.bupt.edu.cn/hls/btv1.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "BingtuanSatelliteTV.cn",
+      "name": "Bingtuan Satellite TV",
+      "country": "CN",
+      "logo": "https://i.imgur.com/Y4qxDqz.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8",
+          "quality": "540p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "BreadTV.cn",
+      "name": "Bread TV",
+      "country": "CN",
+      "logo": "https://bread-tv.com/uploads/allimg/241202/9_1836542371.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
           "quality": "720p",
           "userAgent": null,
           "referrer": null
@@ -99,7 +217,7 @@
     },
     {
       "id": "CCTV1.cn",
-      "name": "CCTV-1 综合",
+      "name": "CCTV-1",
       "country": "CN",
       "logo": "https://i.imgur.com/TpA3cUl.png",
       "category": "央视",
@@ -133,7 +251,7 @@
     },
     {
       "id": "CCTV10.cn",
-      "name": "CCTV-10 科教",
+      "name": "CCTV-10",
       "country": "CN",
       "logo": "https://i.imgur.com/sSSO7UD.png",
       "category": "央视",
@@ -155,7 +273,7 @@
     },
     {
       "id": "CCTV11.cn",
-      "name": "CCTV-11 戏曲",
+      "name": "CCTV-11",
       "country": "CN",
       "logo": "https://i.imgur.com/CjOWx7L.png",
       "category": "央视",
@@ -171,7 +289,7 @@
     },
     {
       "id": "CCTV12.cn",
-      "name": "CCTV-12 社会与法",
+      "name": "CCTV-12",
       "country": "CN",
       "logo": "https://i.imgur.com/3yTuiOM.png",
       "category": "央视",
@@ -187,7 +305,7 @@
     },
     {
       "id": "CCTV13.cn",
-      "name": "CCTV-13 新闻",
+      "name": "CCTV-13",
       "country": "CN",
       "logo": "https://i.imgur.com/6MTar6J.png",
       "category": "央视",
@@ -203,7 +321,7 @@
     },
     {
       "id": "CCTV14.cn",
-      "name": "CCTV-14 少儿",
+      "name": "CCTV-14",
       "country": "CN",
       "logo": "https://i.imgur.com/c5SXW7i.png",
       "category": "央视",
@@ -219,7 +337,7 @@
     },
     {
       "id": "CCTV15.cn",
-      "name": "CCTV-15 音乐",
+      "name": "CCTV-15",
       "country": "CN",
       "logo": "https://i.imgur.com/CCV0eRG.png",
       "category": "央视",
@@ -235,7 +353,7 @@
     },
     {
       "id": "CCTV16.cn",
-      "name": "CCTV-16 奥林匹克",
+      "name": "CCTV-16",
       "country": "CN",
       "logo": "https://i.imgur.com/ZzV6JQp.png",
       "category": "央视",
@@ -251,7 +369,7 @@
     },
     {
       "id": "CCTV17.cn",
-      "name": "CCTV-17 农业农村",
+      "name": "CCTV-17",
       "country": "CN",
       "logo": "https://i.imgur.com/jSQURxS.png",
       "category": "央视",
@@ -267,7 +385,7 @@
     },
     {
       "id": "CCTV2.cn",
-      "name": "CCTV-2 财经",
+      "name": "CCTV-2",
       "country": "CN",
       "logo": "https://i.imgur.com/ILamhwU.png",
       "category": "央视",
@@ -283,7 +401,7 @@
     },
     {
       "id": "CCTV3.cn",
-      "name": "CCTV-3 综艺",
+      "name": "CCTV-3",
       "country": "CN",
       "logo": "https://i.imgur.com/iFlkIuw.png",
       "category": "央视",
@@ -298,8 +416,24 @@
       ]
     },
     {
+      "id": "CCTV4America.cn",
+      "name": "CCTV-4 America",
+      "country": "CN",
+      "logo": "https://i.imgur.com/gBbLyqh.png",
+      "category": "央视",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "CCTV4Asia.cn",
-      "name": "CCTV-4 中文国际亚洲",
+      "name": "CCTV-4 Asia",
       "country": "CN",
       "logo": "https://i.imgur.com/tWt4Wou.png",
       "category": "央视",
@@ -315,7 +449,7 @@
     },
     {
       "id": "CCTV4Europe.cn",
-      "name": "CCTV-4 中文国际欧洲",
+      "name": "CCTV-4 Europe",
       "country": "CN",
       "logo": "https://i.imgur.com/HGLFdfk.png",
       "category": "央视",
@@ -336,24 +470,8 @@
       ]
     },
     {
-      "id": "CCTV4America.cn",
-      "name": "CCTV-4 中文国际美洲",
-      "country": "CN",
-      "logo": "https://i.imgur.com/gBbLyqh.png",
-      "category": "央视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
       "id": "CCTV4K.cn",
-      "name": "CCTV-4K 超高清",
+      "name": "CCTV-4K",
       "country": "CN",
       "logo": "https://i.imgur.com/fxusYlX.png",
       "category": "央视",
@@ -369,7 +487,7 @@
     },
     {
       "id": "CCTV5Plus.cn",
-      "name": "CCTV-5+ 体育赛事",
+      "name": "CCTV-5+",
       "country": "CN",
       "logo": "https://i.imgur.com/OK8mdJV.png",
       "category": "央视",
@@ -385,7 +503,7 @@
     },
     {
       "id": "CCTV6.cn",
-      "name": "CCTV-6 电影",
+      "name": "CCTV-6",
       "country": "CN",
       "logo": "https://i.imgur.com/rFiaef7.png",
       "category": "央视",
@@ -413,7 +531,7 @@
     },
     {
       "id": "CCTV7.cn",
-      "name": "CCTV-7 国防军事",
+      "name": "CCTV-7",
       "country": "CN",
       "logo": "https://i.imgur.com/CKcPMQC.png",
       "category": "央视",
@@ -429,7 +547,7 @@
     },
     {
       "id": "CCTV8.cn",
-      "name": "CCTV-8 电视剧",
+      "name": "CCTV-8",
       "country": "CN",
       "logo": "https://i.imgur.com/GyHaZ8X.png",
       "category": "央视",
@@ -445,7 +563,7 @@
     },
     {
       "id": "CCTV8K.cn",
-      "name": "CCTV-8K 超高清",
+      "name": "CCTV-8K",
       "country": "CN",
       "logo": "https://i.imgur.com/fxVPMJF.png",
       "category": "央视",
@@ -461,7 +579,7 @@
     },
     {
       "id": "CCTV9.cn",
-      "name": "CCTV-9 纪录",
+      "name": "CCTV-9",
       "country": "CN",
       "logo": "https://i.imgur.com/3tivvMm.png",
       "category": "央视",
@@ -476,56 +594,8 @@
       ]
     },
     {
-      "id": "CCTVWorldGeography.cn",
-      "name": "CCTV-世界地理",
-      "country": "CN",
-      "logo": "https://i.imgur.com/V2ncOXi.png",
-      "category": "央视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CCTVWeaponTechnology.cn",
-      "name": "CCTV-兵器科技",
-      "country": "CN",
-      "logo": "https://i.imgur.com/QlF96eS.png",
-      "category": "央视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CCTVHealth.cn",
-      "name": "CCTV-卫生健康",
-      "country": "CN",
-      "logo": "https://i.imgur.com/AzpRtCz.png",
-      "category": "央视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
       "id": "CCTVBilliards.cn",
-      "name": "CCTV-央视台球",
+      "name": "CCTV-Billiards",
       "country": "CN",
       "logo": "https://i.imgur.com/WK3keM9.png",
       "category": "央视",
@@ -541,7 +611,7 @@
     },
     {
       "id": "CCTVCultureofQuality.cn",
-      "name": "CCTV-央视文化精品",
+      "name": "CCTV-Culture of Quality",
       "country": "CN",
       "logo": "https://i.imgur.com/Paig8gG.png",
       "category": "央视",
@@ -556,8 +626,136 @@
       ]
     },
     {
+      "id": "CCTVGolfTennis.cn",
+      "name": "CCTV-Golf & Tennis",
+      "country": "CN",
+      "logo": "https://i.imgur.com/iqJJTmH.png",
+      "category": "央视",
+      "isSports": true,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVHealth.cn",
+      "name": "CCTV-Health",
+      "country": "CN",
+      "logo": "https://i.imgur.com/AzpRtCz.png",
+      "category": "央视",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVNostalgiaTheater.cn",
+      "name": "CCTV-Nostalgia Theater",
+      "country": "CN",
+      "logo": "https://i.imgur.com/TVs9PBc.png",
+      "category": "央视",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVStormFootball.cn",
+      "name": "CCTV-Storm Football",
+      "country": "CN",
+      "logo": "https://i.imgur.com/Fy6HkX0.png",
+      "category": "央视",
+      "isSports": true,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVStormMusic.cn",
+      "name": "CCTV-Storm Music",
+      "country": "CN",
+      "logo": "https://i.imgur.com/IiiRmrf.png",
+      "category": "央视",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVStormTheater.cn",
+      "name": "CCTV-Storm Theater",
+      "country": "CN",
+      "logo": "https://i.imgur.com/rEttkKm.png",
+      "category": "央视",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVTheFirstTheater.cn",
+      "name": "CCTV-The First Theater",
+      "country": "CN",
+      "logo": "https://i.imgur.com/eFxD3hq.png",
+      "category": "央视",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVWeaponTechnology.cn",
+      "name": "CCTV-Weapon & Technology",
+      "country": "CN",
+      "logo": "https://i.imgur.com/QlF96eS.png",
+      "category": "央视",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "CCTVWomensFashion.cn",
-      "name": "CCTV-女性时尚",
+      "name": "CCTV-Women's Fashion",
       "country": "CN",
       "logo": "https://i.imgur.com/FVbP0aP.png",
       "category": "央视",
@@ -578,15 +776,15 @@
       ]
     },
     {
-      "id": "CCTVNostalgiaTheater.cn",
-      "name": "CCTV-怀旧剧场",
+      "id": "CCTVWorldGeography.cn",
+      "name": "CCTV-World Geography",
       "country": "CN",
-      "logo": "https://i.imgur.com/TVs9PBc.png",
+      "logo": "https://i.imgur.com/V2ncOXi.png",
       "category": "央视",
       "isSports": false,
       "streams": [
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
           "quality": "1080p",
           "userAgent": null,
           "referrer": null
@@ -594,80 +792,48 @@
       ]
     },
     {
-      "id": "CCTVTheFirstTheater.cn",
-      "name": "CCTV-第一剧场",
+      "id": "CETV1.cn",
+      "name": "CETV-1",
       "country": "CN",
-      "logo": "https://i.imgur.com/eFxD3hq.png",
-      "category": "央视",
+      "logo": "https://i.imgur.com/6sOHLq8.png",
+      "category": "地方频道",
       "isSports": false,
       "streams": [
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
-          "quality": "1080p",
+          "url": "http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV",
+          "quality": "576p",
           "userAgent": null,
           "referrer": null
         }
       ]
     },
     {
-      "id": "CCTVStormTheater.cn",
-      "name": "CCTV-风云剧场",
+      "id": "CETV2.cn",
+      "name": "CETV-2",
       "country": "CN",
-      "logo": "https://i.imgur.com/rEttkKm.png",
-      "category": "央视",
+      "logo": "https://i.imgur.com/ZD8XPmw.png",
+      "category": "地方频道",
       "isSports": false,
       "streams": [
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
-          "quality": "1080p",
+          "url": "http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV",
+          "quality": "576p",
           "userAgent": null,
           "referrer": null
         }
       ]
     },
     {
-      "id": "CCTVStormFootball.cn",
-      "name": "CCTV-风云足球",
+      "id": "CETV3.cn",
+      "name": "CETV-3",
       "country": "CN",
-      "logo": "https://i.imgur.com/Fy6HkX0.png",
-      "category": "央视",
-      "isSports": true,
-      "streams": [
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CCTVStormMusic.cn",
-      "name": "CCTV-风云音乐",
-      "country": "CN",
-      "logo": "https://i.imgur.com/IiiRmrf.png",
-      "category": "央视",
+      "logo": "https://i.imgur.com/nkXzRJ6.png",
+      "category": "地方频道",
       "isSports": false,
       "streams": [
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CCTVGolfTennis.cn",
-      "name": "CCTV-高尔夫·网球",
-      "country": "CN",
-      "logo": "https://i.imgur.com/iqJJTmH.png",
-      "category": "央视",
-      "isSports": true,
-      "streams": [
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
-          "quality": "1080p",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+          "quality": null,
           "userAgent": null,
           "referrer": null
         }
@@ -675,7 +841,7 @@
     },
     {
       "id": "CGNTVChinese.tw",
-      "name": "CGN中文台",
+      "name": "CGNTV Chinese",
       "country": "TW",
       "logo": "https://i.imgur.com/bPoPAbR.png",
       "category": "港台",
@@ -923,7 +1089,7 @@
     },
     {
       "id": "CHCAction.cn",
-      "name": "CHC动作电影",
+      "name": "CHC Action",
       "country": "CN",
       "logo": "https://i.imgur.com/AuiVcyh.png",
       "category": "地方频道",
@@ -939,7 +1105,7 @@
     },
     {
       "id": "CHCHomeTheater.cn",
-      "name": "CHC家庭影院",
+      "name": "CHC Home Theater",
       "country": "CN",
       "logo": "https://i.imgur.com/AwBldBE.png",
       "category": "地方频道",
@@ -948,6 +1114,130 @@
         {
           "url": "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CNDFilmDiscoveryChannel.cn",
+      "name": "CND Film Discovery Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/2FJfPDx.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://125.210.152.18:9090/live/FXZL_750.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CNDFilmMiddleSchoolChannel.cn",
+      "name": "CND Film Middle School Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/4uG8HsQ.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CTSNews.tw",
+      "name": "CTS News",
+      "country": "TW",
+      "logo": "https://i.imgur.com/V1EVtRm.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://seb.sason.top/sc/hsxw_fhd.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "CelestialMovies.hk",
+      "name": "Celestial Movies",
+      "country": "HK",
+      "logo": "https://i.imgur.com/Mb5ssnu.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8",
+          "quality": "576i",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChangshaNewsChannel.cn",
+      "name": "Changsha News Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/csxwpd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChaozhouPublicChannel.cn",
+      "name": "Chaozhou Public Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/8YIrgB7.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChifengComprehensiveNewsChanel.cn",
+      "name": "Chifeng Comprehensive News Chanel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+          "quality": null,
           "userAgent": null,
           "referrer": null
         }
@@ -964,6 +1254,22 @@
         {
           "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChinaWeatherChannel.cn",
+      "name": "China Weather Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/syNwDpg.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8",
+          "quality": "576p",
           "userAgent": null,
           "referrer": null
         }
@@ -1002,6 +1308,70 @@
       ]
     },
     {
+      "id": "ChuxiongNewsChannel.cn",
+      "name": "Chuxiong News Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChuzhouNewsChannel.cn",
+      "name": "Chuzhou News Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/9JfZJRv.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://live.cztv.cc:85/live/xwpd.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChuzhouPublicChannel.cn",
+      "name": "Chuzhou Public Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/9JfZJRv.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://live.cztv.cc:85/live/ggpd.m3u8",
+          "quality": "400p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChuzhouScienceEducationChannel.cn",
+      "name": "Chuzhou Science & Education Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/9JfZJRv.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://live.cztv.cc:85/live/sjpd.m3u8",
+          "quality": "400p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "CloseUpChina.cn",
       "name": "Close-Up China",
       "country": "CN",
@@ -1012,6 +1382,22 @@
         {
           "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "DaAi1.tw",
+      "name": "DaAi 1",
+      "country": "TW",
+      "logo": "https://i.imgur.com/KdJi9af.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://pulltv1.wanfudaluye.com/live/tv1.m3u8",
+          "quality": "720p",
           "userAgent": null,
           "referrer": null
         }
@@ -1060,6 +1446,60 @@
         {
           "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "DocumentaryHumanitiesChannel.cn",
+      "name": "Documentary Humanities Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/CEcNWsE.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "DongguanComprehensiveNewsChannel.cn",
+      "name": "Dongguan Comprehensive News Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/dgtv1.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "DragonTVInternational.cn",
+      "name": "Dragon TV International",
+      "country": "CN",
+      "logo": "https://i.imgur.com/WqM6xnF.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://op-group1-swiftservesd-1.dens.tv/s/s29/index.m3u8",
+          "quality": "480p",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        },
+        {
+          "url": "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8",
+          "quality": null,
           "userAgent": null,
           "referrer": null
         }
@@ -1130,6 +1570,38 @@
       ]
     },
     {
+      "id": "FujianChildrensChannel.cn",
+      "name": "Fujian Children's Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/0lhiBNa.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "FujianStraitsTV.cn",
+      "name": "Fujian Straits TV",
+      "country": "CN",
+      "logo": "https://i.imgur.com/oNM7aiL.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "GoldenEagleCartoon.cn",
       "name": "Golden Eagle Cartoon",
       "country": "CN",
@@ -1164,6 +1636,38 @@
       ]
     },
     {
+      "id": "GoldenJade.hk",
+      "name": "Golden Jade",
+      "country": "HK",
+      "logo": "https://i.imgur.com/lPYxsUr.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "Good2.tw",
+      "name": "Good 2",
+      "country": "TW",
+      "logo": "https://i.imgur.com/YxFRoft.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://live.streamingfast.net/osmflivech2.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "GoodTV.tw",
       "name": "Good TV",
       "country": "TW",
@@ -1189,6 +1693,22 @@
       "streams": [
         {
           "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "GuangxiVarietyTravelChannel.cn",
+      "name": "Guangxi Variety & Travel Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/gxzypd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
           "quality": null,
           "userAgent": null,
           "referrer": null
@@ -1240,6 +1760,60 @@
       ]
     },
     {
+      "id": "HakkaTV.tw",
+      "name": "Hakka TV",
+      "country": "TW",
+      "logo": "https://i.imgur.com/1CdGSbU.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "HarbinComprehensiveNewsChannel.cn",
+      "name": "Harbin Comprehensive News Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "HarbinLifestyleChannel.cn",
+      "name": "Harbin Lifestyle Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "HarbinMovieChannel.cn",
       "name": "Harbin Movie Channel",
       "country": "CN",
@@ -1256,6 +1830,22 @@
       ]
     },
     {
+      "id": "HebeiTV.cn",
+      "name": "Hebei TV",
+      "country": "CN",
+      "logo": "https://i.imgur.com/Z5Ppzbi.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
+          "quality": "540p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "HebiNewsChannel.cn",
       "name": "Hebi News Channel",
       "country": "CN",
@@ -1266,6 +1856,22 @@
         {
           "url": "http://pili-live-hls.hebitv.com/hebi/hebi.m3u8",
           "quality": "480p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "HeilongjiangTV.cn",
+      "name": "Heilongjiang TV",
+      "country": "CN",
+      "logo": "https://i.imgur.com/9fj1uba.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8",
+          "quality": "1080p",
           "userAgent": null,
           "referrer": null
         }
@@ -1304,6 +1910,76 @@
       ]
     },
     {
+      "id": "HunanEconomyChannel.cn",
+      "name": "Hunan Economy Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/hnjs.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "HunanEntertainmentChannel.cn",
+      "name": "Hunan Entertainment Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://192.151.150.154/live/hnyl.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "HunanNewsChannel.cn",
+      "name": "Hunan News Channel",
+      "country": "CN",
+      "logo": "https://static.tvtropes.org/pmwiki/pub/images/hunantv_logo.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "HunanPoliticsLawChannel.cn",
+      "name": "Hunan Politics & Law Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/cszfpd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "HunanTV.cn",
       "name": "Hunan TV",
       "country": "CN",
@@ -1314,6 +1990,272 @@
         {
           "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
           "quality": "2160p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "HunanWomensChannel.cn",
+      "name": "Hunan Womens Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/csnxpd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "IndigenousTV.tw",
+      "name": "Indigenous TV",
+      "country": "TW",
+      "logo": "https://i.imgur.com/vmk4F9u.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "Jade.hk",
+      "name": "Jade",
+      "country": "HK",
+      "logo": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuCityChannel.cn",
+      "name": "Jiangsu City Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jscs.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221225929/index.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuEducationalChannel.cn",
+      "name": "Jiangsu Educational Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jsjy.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuMovieChannel.cn",
+      "name": "Jiangsu Movie Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jsys.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuPublicNewsChannel.cn",
+      "name": "Jiangsu Public & News Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jsgg.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuSatelliteTV.cn",
+      "name": "Jiangsu Satellite TV",
+      "country": "CN",
+      "logo": null,
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuSportsLeisureChannel.cn",
+      "name": "Jiangsu Sports & Leisure Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
+      "category": "地方频道",
+      "isSports": true,
+      "streams": [
+        {
+          "url": "http://183.207.249.12/PLTV/4/224/3221225935/index.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiChildrensChannel.cn",
+      "name": "Jiangxi Children's Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jxtv6.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiCityChannel.cn",
+      "name": "Jiangxi City Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jxds.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiEconomyLifeChannel.cn",
+      "name": "Jiangxi Economy & Life Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jxtv3.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiMovieChannel.cn",
+      "name": "Jiangxi Movie Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jiangxi.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiPublicAgricultureChannel.cn",
+      "name": "Jiangxi Public & Agriculture Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jxgg.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8",
+          "quality": null,
           "userAgent": null,
           "referrer": null
         }
@@ -1378,6 +2320,86 @@
       ]
     },
     {
+      "id": "JilinCityChannel.cn",
+      "name": "Jilin City Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jldspd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JilinLifestyleChannel.cn",
+      "name": "Jilin Lifestyle Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jlshpd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JilinMovieChannel.cn",
+      "name": "Jilin Movie Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jlyspd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JilinRuralChannel.cn",
+      "name": "Jilin Rural Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jlxcpd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "JingmenComprehensiveNewsChannel.cn",
+      "name": "Jingmen Comprehensive News Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "JiuquanTVNewsComprehensiveChannel.cn",
       "name": "Jiuquan TV News Comprehensive Channel",
       "country": "CN",
@@ -1404,6 +2426,70 @@
         {
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9901",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "KangbaTV.cn",
+      "name": "Kangba TV",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/kangbatv.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "LanzhouComprehensiveNewsChannel.cn",
+      "name": "Lanzhou Comprehensive News Channel",
+      "country": "CN",
+      "logo": "https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "LanzhouCultureTourismChannel.cn",
+      "name": "Lanzhou Culture & Tourism Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/lanzhou.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "LiangshanTV.cn",
+      "name": "Liangshan TV",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/liangshantv.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://118.122.2.29:9999/hls/47/index.m3u8",
+          "quality": null,
           "userAgent": null,
           "referrer": null
         }
@@ -1468,6 +2554,90 @@
       ]
     },
     {
+      "id": "MeiAhMovieChannel.hk",
+      "name": "Mei Ah Movie Channel",
+      "country": "HK",
+      "logo": "https://i.imgur.com/laGiFM1.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "NanchangNewsGeneralistChannel.cn",
+      "name": "Nanchang News & Generalist Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/nctv1.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "NeiMonggolTV.cn",
+      "name": "Nei Monggol TV",
+      "country": "CN",
+      "logo": "https://i.imgur.com/WeugJBE.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
+          "quality": "960p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": null
+        },
+        {
+          "url": "http://1.24.190.98:10080/hls/39/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://110.19.156.172:9901/tsfile/live/1003_1.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221225836/index.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+          "quality": "1080i",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "NeiMonggolTV2MongolianCultureChannel.cn",
       "name": "Nei Monggol TV 2 Mongolian Culture Channel",
       "country": "CN",
@@ -1500,6 +2670,40 @@
         {
           "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "NingxiaSatelliteChannel.cn",
+      "name": "Ningxia Satellite Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/nUQE4Ib.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8",
+          "quality": "540p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8",
+          "quality": "576p",
           "userAgent": null,
           "referrer": null
         }
@@ -1544,6 +2748,74 @@
       ]
     },
     {
+      "id": "PhoenixChineseChannel.hk",
+      "name": "Phoenix Chinese Channel",
+      "country": "HK",
+      "logo": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://125.210.152.18:9090/live/FHZW_1200.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "PhoenixInfoNewsChannel.hk",
+      "name": "Phoenix InfoNews Channel",
+      "country": "HK",
+      "logo": "https://i.imgur.com/mt4h3VO.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8",
+          "quality": null,
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        },
+        {
+          "url": "http://125.210.152.18:9090/live/FHZX_1200.m3u8",
+          "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://php.17186.eu.org/phtv/fhzx.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "PingxiangTVNewsChannel.cn",
       "name": "Pingxiang TV News Channel",
       "country": "CN",
@@ -1554,6 +2826,126 @@
         {
           "url": "http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8",
           "quality": "576p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "QTV1.cn",
+      "name": "QTV-1",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/qdtv1.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "QTV2.cn",
+      "name": "QTV-2",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/qdtv2.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "QTV3.cn",
+      "name": "QTV-3",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/qdtv3.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "QTV4.cn",
+      "name": "QTV-4",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/qdtv4.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "QTV5.cn",
+      "name": "QTV-5",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/qdtv5.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "QTV6.cn",
+      "name": "QTV-6",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/qdtv6.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8",
+          "quality": null,
           "userAgent": null,
           "referrer": null
         }
@@ -1588,6 +2980,92 @@
       ]
     },
     {
+      "id": "RTHKTV31.hk",
+      "name": "RTHK TV 31",
+      "country": "HK",
+      "logo": "https://i.imgur.com/kf818kM.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8",
+          "quality": "360p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV32.hk",
+      "name": "RTHK TV 32",
+      "country": "HK",
+      "logo": "https://i.imgur.com/MXLuUoU.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV33.hk",
+      "name": "RTHK TV 33",
+      "country": "HK",
+      "logo": "https://i.imgur.com/2MProun.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV34.hk",
+      "name": "RTHK TV 34",
+      "country": "HK",
+      "logo": "https://i.imgur.com/Kq5A6Qn.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV35.hk",
+      "name": "RTHK TV 35",
+      "country": "HK",
+      "logo": "https://i.imgur.com/FQmNKDS.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "SETNews.tw",
       "name": "SET News",
       "country": "TW",
@@ -1614,6 +3092,22 @@
         {
           "url": "http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv",
           "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ShandongSatelliteTV.cn",
+      "name": "Shandong Satellite TV",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/shandongtv.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://125.210.152.18:9090/live/SDWSHD_H265.m3u8",
+          "quality": "720p",
           "userAgent": null,
           "referrer": null
         }
@@ -1762,6 +3256,76 @@
       ]
     },
     {
+      "id": "ShenzhenSatelliteTV.cn",
+      "name": "Shenzhen Satellite TV",
+      "country": "CN",
+      "logo": null,
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
+          "quality": "2160p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "SichuanSatelliteTV.cn",
       "name": "Sichuan Satellite TV",
       "country": "CN",
@@ -1812,6 +3376,22 @@
       ]
     },
     {
+      "id": "SipingTV.cn",
+      "name": "Siping TV",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/sptv1.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "SupremeMasterTV.tw",
       "name": "Supreme Master TV",
       "country": "TW",
@@ -1821,6 +3401,22 @@
       "streams": [
         {
           "url": "https://lbs-us1.suprememastertv.com/720p.m3u8",
+          "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "TTV.tw",
+      "name": "TTV",
+      "country": "TW",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
           "quality": "720p",
           "userAgent": null,
           "referrer": null
@@ -1885,22 +3481,6 @@
       "streams": [
         {
           "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "Jade.hk",
-      "name": "TVB翡翠台",
-      "country": "HK",
-      "logo": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8",
           "quality": "1080p",
           "userAgent": null,
           "referrer": null
@@ -1994,8 +3574,36 @@
       ]
     },
     {
+      "id": "TonghuaTV.cn",
+      "name": "Tonghua TV",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/thtv1.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://139.211.217.79:9004/hls/75/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+          "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "VoATVChina.cn",
-      "name": "VOA美国之音",
+      "name": "VoA TV China",
       "country": "CN",
       "logo": "https://i.imgur.com/XCTZkoq.png",
       "category": "地方频道",
@@ -2216,6 +3824,22 @@
       ]
     },
     {
+      "id": "YanbianCineseComprehensiveChannel.cn",
+      "name": "Yanbian Cinese Comprehensive Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "YanbianSatelliteTV.cn",
       "name": "Yanbian Satellite TV",
       "country": "CN",
@@ -2250,6 +3874,38 @@
       ]
     },
     {
+      "id": "YichangSanxiaGeneralChannel.cn",
+      "name": "Yichang Sanxia General Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "YichangSanxiaTravelLifeChannel.cn",
+      "name": "Yichang Sanxia Travel & Life Channel",
+      "country": "CN",
+      "logo": "https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
       "id": "YouManCartoonChannel.cn",
       "name": "You Man Cartoon Channel",
       "country": "CN",
@@ -2272,189 +3928,11 @@
       ]
     },
     {
-      "id": "ZhejiangInternationalChannel.cn",
-      "name": "Zhejiang International Channel",
-      "country": "CN",
-      "logo": "https://i.imgur.com/XOL1Hph.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "DragonTVInternational.cn",
-      "name": "东方卫视国际",
-      "country": "CN",
-      "logo": "https://i.imgur.com/WqM6xnF.png",
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://op-group1-swiftservesd-1.dens.tv/s/s29/index.m3u8",
-          "quality": "480p",
-          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
-          "referrer": "https://www.dens.tv/"
-        },
-        {
-          "url": "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "DongguanComprehensiveNewsChannel.cn",
-      "name": "东莞广播电视台",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/dgtv1.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CETV1.cn",
-      "name": "中国教育电视台",
-      "country": "CN",
-      "logo": "https://i.imgur.com/6sOHLq8.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CETV2.cn",
-      "name": "中国教育电视台",
-      "country": "CN",
-      "logo": "https://i.imgur.com/ZD8XPmw.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CETV3.cn",
-      "name": "中国教育电视台",
-      "country": "CN",
-      "logo": "https://i.imgur.com/nkXzRJ6.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ChinaWeatherChannel.cn",
-      "name": "中国气象频道",
-      "country": "CN",
-      "logo": "https://i.imgur.com/syNwDpg.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CNDFilmMiddleSchoolChannel.cn",
-      "name": "中央新影-中学生",
-      "country": "CN",
-      "logo": "https://i.imgur.com/4uG8HsQ.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CNDFilmDiscoveryChannel.cn",
-      "name": "中央新影-发现之旅",
-      "country": "CN",
-      "logo": "https://i.imgur.com/2FJfPDx.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://125.210.152.18:9090/live/FXZL_750.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JilinRuralChannel.cn",
-      "name": "乡村频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jlxcpd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
       "id": "YunnanSatelliteTV.cn",
-      "name": "云南卫视",
+      "name": "Yunnan Satellite TV",
       "country": "CN",
       "logo": "https://www.tvchinese.net/uploads/tv/yunnantv.jpg",
-      "category": "卫视",
+      "category": "地方频道",
       "isSports": false,
       "streams": [
         {
@@ -2496,754 +3974,16 @@
       ]
     },
     {
-      "id": "AsianDrama.hk",
-      "name": "亞洲劇台",
-      "country": "HK",
-      "logo": "https://i.imgur.com/wqtN7mH.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "QTV4.cn",
-      "name": "休闲资讯频道",
+      "id": "ZhejiangInternationalChannel.cn",
+      "name": "Zhejiang International Channel",
       "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/qdtv4.jpg",
+      "logo": "https://i.imgur.com/XOL1Hph.png",
       "category": "地方频道",
       "isSports": false,
       "streams": [
         {
-          "url": "http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
           "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangxiPublicAgricultureChannel.cn",
-      "name": "公共·农业频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jxgg.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "BingtuanSatelliteTV.cn",
-      "name": "兵团卫视",
-      "country": "CN",
-      "logo": "https://i.imgur.com/Y4qxDqz.png",
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8",
-          "quality": "540p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "NeiMonggolTV.cn",
-      "name": "内蒙古广播电视台",
-      "country": "CN",
-      "logo": "https://i.imgur.com/WeugJBE.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
-          "quality": "960p",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
-          "referrer": null
-        },
-        {
-          "url": "http://1.24.190.98:10080/hls/39/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://110.19.156.172:9901/tsfile/live/1003_1.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221225836/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-          "quality": "1080i",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "LiangshanTV.cn",
-      "name": "凉山彝语频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/liangshantv.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://118.122.2.29:9999/hls/47/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "BeijingSatelliteTV.cn",
-      "name": "北京卫视",
-      "country": "CN",
-      "logo": "https://i.imgur.com/vsktAez.png",
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://ivi.bupt.edu.cn/hls/btv1.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "NingxiaSatelliteChannel.cn",
-      "name": "卫视频道",
-      "country": "CN",
-      "logo": "https://i.imgur.com/nUQE4Ib.png",
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8",
-          "quality": "540p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "IndigenousTV.tw",
-      "name": "原住民族電視台",
-      "country": "TW",
-      "logo": "https://i.imgur.com/vmk4F9u.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "TTV.tw",
-      "name": "台视",
-      "country": "TW",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "SipingTV.cn",
-      "name": "四平广播电视台",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/sptv1.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "DaAi1.tw",
-      "name": "大愛電視",
-      "country": "TW",
-      "logo": "https://i.imgur.com/KdJi9af.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://pulltv1.wanfudaluye.com/live/tv1.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CelestialMovies.hk",
-      "name": "天映频道",
-      "country": "HK",
-      "logo": "https://i.imgur.com/Mb5ssnu.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8",
-          "quality": "576i",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "Good2.tw",
-      "name": "好消息電視台",
-      "country": "TW",
-      "logo": "https://i.imgur.com/YxFRoft.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://live.streamingfast.net/osmflivech2.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "AnhuiTV.cn",
-      "name": "安徽卫视",
-      "country": "CN",
-      "logo": "https://i.imgur.com/gDn101f.png",
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "AnshunComprehensiveNewsChannel.cn",
-      "name": "安顺新闻综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/anshun.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HakkaTV.tw",
-      "name": "客家電視台",
-      "country": "TW",
-      "logo": "https://i.imgur.com/1CdGSbU.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangxiChildrensChannel.cn",
-      "name": "少儿频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jxtv6.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ShandongSatelliteTV.cn",
-      "name": "山东卫视",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/shandongtv.jpg",
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://125.210.152.18:9090/live/SDWSHD_H265.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "KangbaTV.cn",
-      "name": "康巴卫视",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/kangbatv.jpg",
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangxiMovieChannel.cn",
-      "name": "影视·旅游频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jiangxi.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JilinMovieChannel.cn",
-      "name": "影视频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jlyspd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "QTV3.cn",
-      "name": "影视频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/qdtv3.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "LanzhouCultureTourismChannel.cn",
-      "name": "文旅频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/lanzhou.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ChifengComprehensiveNewsChanel.cn",
-      "name": "新闻综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HarbinComprehensiveNewsChannel.cn",
-      "name": "新闻综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JingmenComprehensiveNewsChannel.cn",
-      "name": "新闻综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "LanzhouComprehensiveNewsChannel.cn",
-      "name": "新闻综合频道",
-      "country": "CN",
-      "logo": "https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "NanchangNewsGeneralistChannel.cn",
-      "name": "新闻综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/nctv1.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "QTV1.cn",
-      "name": "新闻综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/qdtv1.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ChuxiongNewsChannel.cn",
-      "name": "新闻频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "YichangSanxiaTravelLifeChannel.cn",
-      "name": "旅游生活频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "YanbianCineseComprehensiveChannel.cn",
-      "name": "汉语综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangsuSportsLeisureChannel.cn",
-      "name": "江苏体育休闲频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
-      "category": "地方频道",
-      "isSports": true,
-      "streams": [
-        {
-          "url": "http://183.207.249.12/PLTV/4/224/3221225935/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangsuPublicNewsChannel.cn",
-      "name": "江苏公共新闻",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jsgg.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangsuSatelliteTV.cn",
-      "name": "江苏卫视",
-      "country": "CN",
-      "logo": null,
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangsuCityChannel.cn",
-      "name": "江苏城市频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jscs.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221225929/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangsuMovieChannel.cn",
-      "name": "江苏影视频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jsys.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangsuEducationalChannel.cn",
-      "name": "江苏教育频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jsjy.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HebeiTV.cn",
-      "name": "河北电视台",
-      "country": "CN",
-      "logo": "https://i.imgur.com/Z5Ppzbi.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
-          "quality": "540p",
           "userAgent": null,
           "referrer": null
         }
@@ -3251,10 +3991,10 @@
     },
     {
       "id": "ZhejiangSatelliteTV.cn",
-      "name": "浙江卫视",
+      "name": "Zhejiang Satellite TV",
       "country": "CN",
       "logo": "https://i.imgur.com/NFFQNhq.png",
-      "category": "卫视",
+      "category": "地方频道",
       "isSports": false,
       "streams": [
         {
@@ -3301,730 +4041,6 @@
         },
         {
           "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ShenzhenSatelliteTV.cn",
-      "name": "深圳卫视",
-      "country": "CN",
-      "logo": null,
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
-          "quality": "2160p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "RTHKTV31.hk",
-      "name": "港台電視31",
-      "country": "HK",
-      "logo": "https://i.imgur.com/kf818kM.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8",
-          "quality": "360p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "RTHKTV32.hk",
-      "name": "港台電視32",
-      "country": "HK",
-      "logo": "https://i.imgur.com/MXLuUoU.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "RTHKTV33.hk",
-      "name": "港台電視33",
-      "country": "HK",
-      "logo": "https://i.imgur.com/2MProun.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "RTHKTV34.hk",
-      "name": "港台電視34",
-      "country": "HK",
-      "logo": "https://i.imgur.com/Kq5A6Qn.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "RTHKTV35.hk",
-      "name": "港台電視35",
-      "country": "HK",
-      "logo": "https://i.imgur.com/FQmNKDS.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HunanEntertainmentChannel.cn",
-      "name": "湖南娱乐频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://192.151.150.154/live/hnyl.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HunanEconomyChannel.cn",
-      "name": "湖南经视",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/hnjs.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ChuzhouPublicChannel.cn",
-      "name": "滁州市广播电视台 公共频道",
-      "country": "CN",
-      "logo": "https://i.imgur.com/9JfZJRv.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://live.cztv.cc:85/live/ggpd.m3u8",
-          "quality": "400p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ChuzhouNewsChannel.cn",
-      "name": "滁州市广播电视台 新闻综合频道",
-      "country": "CN",
-      "logo": "https://i.imgur.com/9JfZJRv.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://live.cztv.cc:85/live/xwpd.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ChuzhouScienceEducationChannel.cn",
-      "name": "滁州市广播电视台 科教频道",
-      "country": "CN",
-      "logo": "https://i.imgur.com/9JfZJRv.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://live.cztv.cc:85/live/sjpd.m3u8",
-          "quality": "400p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ChaozhouPublicChannel.cn",
-      "name": "潮州公共",
-      "country": "CN",
-      "logo": "https://i.imgur.com/8YIrgB7.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "QTV2.cn",
-      "name": "生活服务频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/qdtv2.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JilinLifestyleChannel.cn",
-      "name": "生活频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jlshpd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "BaichengTV.cn",
-      "name": "白城新闻综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/baicheng.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "FujianChildrensChannel.cn",
-      "name": "福建少儿频道",
-      "country": "CN",
-      "logo": "https://i.imgur.com/0lhiBNa.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "FujianStraitsTV.cn",
-      "name": "福建海峡卫视",
-      "country": "CN",
-      "logo": "https://i.imgur.com/oNM7aiL.png",
-      "category": "卫视",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "DocumentaryHumanitiesChannel.cn",
-      "name": "纪实人文频道",
-      "country": "CN",
-      "logo": "https://i.imgur.com/CEcNWsE.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangxiEconomyLifeChannel.cn",
-      "name": "经济生活频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jxtv3.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "YichangSanxiaGeneralChannel.cn",
-      "name": "综合频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "GuangxiVarietyTravelChannel.cn",
-      "name": "综艺旅游频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/gxzypd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "MeiAhMovieChannel.hk",
-      "name": "美亞電影台",
-      "country": "HK",
-      "logo": "https://i.imgur.com/laGiFM1.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "CTSNews.tw",
-      "name": "華視新聞資訊台",
-      "country": "TW",
-      "logo": "https://i.imgur.com/V1EVtRm.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://seb.sason.top/sc/hsxw_fhd.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "TonghuaTV.cn",
-      "name": "通化县广播电视台",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/thtv1.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://139.211.217.79:9004/hls/75/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JiangxiCityChannel.cn",
-      "name": "都市频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jxds.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "JilinCityChannel.cn",
-      "name": "都市频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/jldspd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "QTV5.cn",
-      "name": "都市频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/qdtv5.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HunanWomensChannel.cn",
-      "name": "长沙女性频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/csnxpd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HunanPoliticsLawChannel.cn",
-      "name": "长沙政法频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/cszfpd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "ChangshaNewsChannel.cn",
-      "name": "长沙新闻频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/csxwpd.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HunanNewsChannel.cn",
-      "name": "长沙新闻频道",
-      "country": "CN",
-      "logo": "https://static.tvtropes.org/pmwiki/pub/images/hunantv_logo.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "QTV6.cn",
-      "name": "青少旅游频道",
-      "country": "CN",
-      "logo": "https://www.tvchinese.net/uploads/tv/qdtv6.jpg",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playlive=1",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8",
-          "quality": null,
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "BreadTV.cn",
-      "name": "面包台",
-      "country": "CN",
-      "logo": "https://bread-tv.com/uploads/allimg/241202/9_1836542371.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "PhoenixChineseChannel.hk",
-      "name": "鳳凰衛視中文台",
-      "country": "HK",
-      "logo": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://125.210.152.18:9090/live/FHZW_1200.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "PhoenixInfoNewsChannel.hk",
-      "name": "鳳凰衛視資訊台",
-      "country": "HK",
-      "logo": "https://i.imgur.com/mt4h3VO.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8",
-          "quality": null,
-          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
-          "referrer": "https://www.dens.tv/"
-        },
-        {
-          "url": "http://125.210.152.18:9090/live/FHZX_1200.m3u8",
-          "quality": "576p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        },
-        {
-          "url": "http://php.17186.eu.org/phtv/fhzx.m3u8",
-          "quality": "720p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "GoldenJade.hk",
-      "name": "黃金翡翠台",
-      "country": "HK",
-      "logo": "https://i.imgur.com/lPYxsUr.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
-      "id": "HeilongjiangTV.cn",
-      "name": "黑龙江电视台",
-      "country": "CN",
-      "logo": "https://i.imgur.com/9fj1uba.png",
-      "category": "地方频道",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8",
           "quality": "1080p",
           "userAgent": null,
           "referrer": null
