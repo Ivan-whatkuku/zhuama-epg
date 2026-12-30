@@ -294,6 +294,11 @@
     "site": "mytvsuper.com",
     "siteID": "J"
   },
+  "Pearl.hk": {
+    "upstreamID": "Pearl.hk@SD",
+    "site": "mytvsuper.com",
+    "siteID": "P"
+  },
   "PhoenixChineseChannel.hk": {
     "upstreamID": "PhoenixChineseChannel.hk@SD",
     "site": "mytvsuper.com",

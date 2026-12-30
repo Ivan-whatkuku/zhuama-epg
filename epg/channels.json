@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:28:11Z",
+  "generatedAt": "2026-12-30T21:07:45Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -1096,6 +1096,12 @@
       "isSports": false,
       "streams": [
         {
+          "url": "http://27.41.251.17:1080/hls/523/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
+        {
           "url": "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
           "quality": "1080p",
           "userAgent": null,
@@ -1111,6 +1117,12 @@
       "category": "地方频道",
       "isSports": false,
       "streams": [
+        {
+          "url": "http://27.41.251.17:1080/hls/525/index.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        },
         {
           "url": "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8",
           "quality": "1080p",
@@ -1205,6 +1217,22 @@
       "streams": [
         {
           "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "ChaozhouComprehensiveChannel.cn",
+      "name": "Chaozhou Comprehensive Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/S7GlCi4.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://27.41.251.17:1080/hls/503/index.m3u8",
           "quality": null,
           "userAgent": null,
           "referrer": null
@@ -1595,6 +1623,22 @@
       "streams": [
         {
           "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "GlobalTravelChannel.cn",
+      "name": "Global Travel Channel",
+      "country": "CN",
+      "logo": "https://i.imgur.com/7qpMDZx.png",
+      "category": "地方频道",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000147.m3u8",
           "quality": null,
           "userAgent": null,
           "referrer": null
@@ -2038,6 +2082,12 @@
         {
           "url": "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8",
           "quality": "1080p",
+          "userAgent": null,
+          "referrer": null
+        },
+        {
+          "url": "http://27.41.251.17:1080/hls/541/index.m3u8",
+          "quality": null,
           "userAgent": null,
           "referrer": null
         }
@@ -2719,6 +2769,22 @@
       "streams": [
         {
           "url": "http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv",
+          "quality": null,
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "Pearl.hk",
+      "name": "Pearl",
+      "country": "HK",
+      "logo": "https://i.imgur.com/UPdcMkW.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "http://27.41.251.17:1080/hls/568/index.m3u8",
           "quality": null,
           "userAgent": null,
           "referrer": null
