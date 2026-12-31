@@ -264,11 +264,6 @@
     "site": "rthk.hk",
     "siteID": "34"
   },
-  "KIX.hk": {
-    "upstreamID": "KIX.hk@SD",
-    "site": "mytvsuper.com",
-    "siteID": "CKIX"
-  },
   "MeiAhMovieChannel.hk": {
     "upstreamID": "MeiAhMovieChannel.hk@SD",
     "site": "mytvsuper.com",
@@ -328,6 +323,11 @@
     "upstreamID": "ShenzhenSatelliteTV.cn@SD",
     "site": "nowplayer.now.com",
     "siteID": "540"
+  },
+  "TaiwanPlusTV.tw": {
+    "upstreamID": "TaiwanPlusTV.tw@SD",
+    "site": "taiwanplus.com",
+    "siteID": "#"
   },
   "CelestialMovies.hk": {
     "upstreamID": "CelestialMovies.hk@SD",

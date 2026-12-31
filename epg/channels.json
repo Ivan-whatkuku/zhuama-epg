@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:12:37Z",
+  "generatedAt": "2026-12-31T17:44:06Z",
   "channels": [
     {
       "id": "AndoTV.cn",
@@ -2466,22 +2466,6 @@
       ]
     },
     {
-      "id": "KIX.hk",
-      "name": "KIX",
-      "country": "HK",
-      "logo": "https://i.imgur.com/zWcUAdb.png",
-      "category": "港台",
-      "isSports": false,
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9901",
-          "quality": "1080p",
-          "userAgent": null,
-          "referrer": null
-        }
-      ]
-    },
-    {
       "id": "KangbaTV.cn",
       "name": "Kangba TV",
       "country": "CN",
@@ -3570,6 +3554,22 @@
         {
           "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
           "quality": "720p",
+          "userAgent": null,
+          "referrer": null
+        }
+      ]
+    },
+    {
+      "id": "TaiwanPlusTV.tw",
+      "name": "Taiwan Plus TV",
+      "country": "TW",
+      "logo": "https://i.imgur.com/SfcZyqm.png",
+      "category": "港台",
+      "isSports": false,
+      "streams": [
+        {
+          "url": "https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8",
+          "quality": "1080p",
           "userAgent": null,
           "referrer": null
         }
